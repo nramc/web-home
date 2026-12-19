@@ -31,6 +31,7 @@ export const projects: ProjectDetail[] = [
         category: "Knowledge",
         stack: ["MkDocs"],
         icon: BookOpen,
+        logo: "/projects/my-notes-logo.svg",
         links: [{ label: "Visit blog", href: "https://blog.codewithram.dev/" }],
     },
     {
@@ -45,7 +46,7 @@ export const projects: ProjectDetail[] = [
         category: "Products",
         stack: ["Java", "REST API", "Vercel"],
         icon: Layers3,
-        logo: "/projects/thirukkural-api-logo.png",
+        logo: "/projects/thirukkural-logo.png",
         links: [
             { label: "Visit site", href: "https://kural.codewithram.dev/" },
             {
